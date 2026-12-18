@@ -3,7 +3,7 @@
     <title>Albert Pai部落格</title>
     <link href="https://albert-myblog.vercel.app/feed.xml" rel="self" />
     <link href="https://albert-myblog.vercel.app" />
-    <updated>2026-12-18T09:11:38+09:00</updated>
+    <updated>2026-12-18T09:13:05+09:00</updated>
     <author>
         <name>Albert Pai</name>
     </author>
@@ -499,6 +499,7 @@
         </author>
         <link href="https://albert-myblog.vercel.app/he-zhi-wai-yu.html"/>
         <id>https://albert-myblog.vercel.app/he-zhi-wai-yu.html</id>
+            <category term="日語學習"/>
 
         <updated>2026-08-09T14:45:13+09:00</updated>
             <summary type="html">
